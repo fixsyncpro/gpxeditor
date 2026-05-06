@@ -1,0 +1,11 @@
+- [/] Initialize Next.js project with Tailwind CSS in `d:\MyCode\fake-my-run`
+- [ ] Install dependencies (leaflet, react-leaflet, @turf/turf, zustand, shadcn/ui components)
+- [ ] Set up `shadcn/ui` components (Slider, Toggle/Switch, Input, Button, ThemeToggle)
+- [ ] Build UI Layout (Left Map, Right details panel, mobile responsiveness)
+- [ ] Incorporate Map component (Leaflet integration)
+- [ ] Implement Route creation logic (Direct Line mode vs Snap to OSRM mode)
+- [ ] Implement GPX interpolation algorithm (Haversine distances + elevation mapping)
+- [ ] Implement simulation metric logic (random variations for pace, calculating duration)
+- [ ] Implement GPX file XML generation and export feature
+- [ ] Wire UI state to Zustand + localStorage persistence
+- [ ] Test uploading generated `.gpx` to Strava for validity
